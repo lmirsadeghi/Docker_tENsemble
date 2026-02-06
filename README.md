@@ -85,7 +85,7 @@ Note: tENsemble.py is the computational core of the project and usually does not
 
 ---
 
-## 5. Prerequisites
+**## 5. Prerequisites**
 
 Operating System: Windows, macOS, or Linux
 
