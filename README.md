@@ -6,6 +6,21 @@
 [https://github.com/lmirsadeghi/Docker_tENsemble](https://github.com/lmirsadeghi/Docker_tENsemble)
 
 ---
+## Table of Contents
+1. [Project Overview](#1-project-overview)
+2. [Core Concept and Innovation](#2-core-concept-and-innovation)
+3. [Why Docker?](#3-why-docker)
+4. [Project Structure](#4-project-structure)
+5. [Prerequisites](#5-prerequisites)
+6. [Building the Docker Image](#6-building-the-docker-image)
+7. [Running the Pipeline (Container Execution)](#7-running-the-pipeline-container-execution)
+8. [Key Parameters](#8-key-parameters)
+9. [Outputs](#9-outputs)
+10. [Reproducibility and Portability](#10-reproducibility-and-portability)
+11. [Conclusion](#11-conclusion)
+
+---
+
 
 ## 1. Project Overview
 In recent years, the advancement of **Next-Generation Sequencing (NGS)** technologies has led to a dramatic increase in both the volume and complexity of omics data, particularly genomic and transcriptomic datasets. Effective analysis of such data, especially in complex diseases like cancer, requires the simultaneous use of bioinformatics tools and advanced **machine learning** algorithms.
@@ -67,7 +82,10 @@ DockerProject/
 │   ├── ...
 
 Note: tENsemble.py is the computational core of the project and usually does not require modification.
-5. Prerequisites
+
+---
+
+## 5. Prerequisites
 
 Operating System: Windows, macOS, or Linux
 
@@ -80,7 +98,9 @@ docker version
 
 Ensure Docker daemon is running.
 
-6. Building the Docker Image
+---
+
+## 6. Building the Docker Image
 
 Navigate to the main project folder (DockerProject) and run:
 
@@ -96,7 +116,9 @@ Test library installation:
 
 docker run --rm tensemble:1.0 python -c "import numpy, pandas, sklearn, xgboost, catboost; print('OK')"
 
-7. Running the Pipeline (Container Execution)
+---
+
+## 7. Running the Pipeline (Container Execution)
 
 Execute the full pipeline:
 
@@ -117,7 +139,10 @@ python /app/tensemble.py ^
 
 Note: Replace <PATH_TO_PROJECT_ROOT> with the absolute path to your project folder.
 
-8. Key Parameters
+---
+
+## 8. Key Parameters
+
 Parameter	Description
 cv = 3	Number of Cross-Validation folds
 cv_repeats = 16	Number of independent repeated validations
@@ -125,7 +150,9 @@ Total runs per classifier	3 × 16 = 48 (~50 runs)
 
 Using 3 folds (instead of the more common 5 or 10) reduces computational cost considering the limited number of labeled samples. Repeating Cross-Validation compensates for variance reduction.
 
-9. Outputs
+---
+
+## 9. Outputs
 
 After execution, output CSV files will be saved in the DockerProject/ folder, including:
 
@@ -135,7 +162,9 @@ Repeated Cross-Validation results
 
 Final ensemble model outputs
 
-10. Reproducibility and Portability
+---
+
+## 10. Reproducibility and Portability
 
 This project, using Docker:
 
@@ -147,6 +176,8 @@ Enables scientific reproducibility, further development, and publication
 
 Docker images can be saved as .tar files and deployed on other systems
 
-11. Conclusion
+
+
+## 11. Conclusion
 
 This pipeline provides a practical, standardized, and reproducible framework for analyzing prostate cancer data and identifying driver genes. The combination of Ensemble Learning, robust statistical validation, and Docker containerization makes this project a reliable tool for bioinformatics and biomedical researchers.
