@@ -80,6 +80,16 @@ DockerProject/
 ├── Results/
 ```
 
+Initially, a central folder for the project (for example, named DockerProject) is created, which includes the main Python script (such as tENsemble.py), input data files (features, train, and test), the Dockerfile, the README.md file, and auxiliary files and supplementary documentation.
+
+The main Python script (with the .py extension, for example tENsemble.py) constitutes the computational core (Core Logic) of the project and represents the main model logic. All processing and analysis steps are performed based on this script, and it implements the computational workflows of the project.
+
+The input data files include feature files that are extracted from mutation and gene expression datasets related to prostate cancer.
+
+The training and test dataset files (train and test) are used for model training and evaluation.
+
+The Dockerfile defines the execution environment and software dependencies of the project and enables reproducible execution independent of the operating system.
+
 ---
 
 ## 5. Prerequisites
