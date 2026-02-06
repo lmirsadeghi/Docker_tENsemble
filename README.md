@@ -107,6 +107,8 @@ docker build -t tensemble:1.0 .
 ```
 Ensure Docker daemon is running.
 
+The Docker image, named Docker Image_tENsemble_v1.0.tar, is available at the following link: https://drive.google.com/drive/folders/1P6DV-OGnNaDNySHGt6Bx9lpk8LaWdWpH?usp=sharing
+
 ---
 
 ## 7. Running the Pipeline (Container Execution)
