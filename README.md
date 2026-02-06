@@ -85,7 +85,7 @@ Note: tENsemble.py is the computational core of the project and usually does not
 
 ---
 
-## 5. **Prerequisites**
+**## 5. Prerequisites**
 
 - **Operating System:** Windows, macOS, or Linux  
 - **Docker Desktop:** Required to run the pipeline. Official installation: [Docker Desktop](https://www.docker.com/products/docker-desktop)
@@ -100,7 +100,7 @@ Ensure Docker daemon is running.
 
 ---
 
-## 6. Building the Docker Image
+**## 6. Building the Docker Image**
 
 Navigate to the main project folder (DockerProject) and run:
 
@@ -118,7 +118,7 @@ docker run --rm tensemble:1.0 python -c "import numpy, pandas, sklearn, xgboost,
 
 ---
 
-## 7. Running the Pipeline (Container Execution)
+**## 7. Running the Pipeline (Container Execution)**
 
 Execute the full pipeline:
 
@@ -141,7 +141,7 @@ Note: Replace <PATH_TO_PROJECT_ROOT> with the absolute path to your project fold
 
 ---
 
-## 8. Key Parameters
+**## 8. Key Parameters**
 
 Parameter	Description
 cv = 3	Number of Cross-Validation folds
@@ -152,7 +152,7 @@ Using 3 folds (instead of the more common 5 or 10) reduces computational cost co
 
 ---
 
-## 9. Outputs
+**## 9. Outputs**
 
 After execution, output CSV files will be saved in the DockerProject/ folder, including:
 
@@ -164,7 +164,7 @@ Final ensemble model outputs
 
 ---
 
-## 10. Reproducibility and Portability
+## **10. Reproducibility and Portability**
 
 This project, using Docker:
 
@@ -178,6 +178,6 @@ Docker images can be saved as .tar files and deployed on other systems
 
 
 
-## 11. Conclusion
+## **11. Conclusion**
 
 This pipeline provides a practical, standardized, and reproducible framework for analyzing prostate cancer data and identifying driver genes. The combination of Ensemble Learning, robust statistical validation, and Docker containerization makes this project a reliable tool for bioinformatics and biomedical researchers.
