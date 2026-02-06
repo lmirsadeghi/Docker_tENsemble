@@ -46,6 +46,8 @@ The computational core of this project is an **Ensemble model** named **tENsembl
 - K-Nearest Neighbors (KNN)
 - Naïve Bayes
 
+This model is designed to predict driver and passenger genes in prostate cancer; however, it is generalizable to other cancer types, provided that the corresponding feature sets are available and derived from the input data of those cancers.
+
 **Advantages:**
 
 - Reduction of variance and increased model stability
