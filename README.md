@@ -87,12 +87,12 @@ Note: tENsemble.py is the computational core of the project and usually does not
 
 ## 5. **Prerequisites**
 
-Operating System: Windows, macOS, or Linux
+- **Operating System:** Windows, macOS, or Linux  
+- **Docker Desktop:** Required to run the pipeline. Official installation: [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
-Docker Desktop: Required to run the pipeline. Official installation: Docker Desktop
+Verify Docker installation by running:
 
-Verify Docker installation:
-
+```bash
 docker version
 
 
